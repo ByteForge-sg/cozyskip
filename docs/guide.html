@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CozySkip guide: set up and use</title>
+<meta name="description" content="How to install CozySkip in Chrome or Safari, use it, and fix common problems.">
+<link rel="icon" href="images/icon.png">
+<style>
+:root{--bg:#f7f3ea;--ink:#26312d;--soft:#5b6861;--line:#ddd5c4;--card:#fffdf8;--deep:#263b33;--sand:#e8ddc6}
+@media (prefers-color-scheme:dark){:root{--bg:#1b2320;--ink:#eee9df;--soft:#aab5ae;--line:#36423d;--card:#232d29;--deep:#d8c9a8;--sand:#1f2b26}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main,footer{max-width:760px;margin:auto;padding:0 24px}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,summary:focus-visible{outline:3px solid #c08a3e;outline-offset:3px}
+h1{font:600 clamp(32px,6vw,46px)/1.15 Georgia,serif;margin:0 0 14px}
+h2{font:600 28px/1.25 Georgia,serif;margin:0 0 6px}
+h3{margin:28px 0 6px;font-size:18px}
+header{padding:44px 0 32px}
+section{padding:40px 0;border-top:1px solid var(--line)}
+.brand{display:flex;gap:10px;align-items:center;font-weight:600;margin-bottom:24px}
+.brand img{width:36px;height:36px}
+.soft{color:var(--soft)}
+.buttons{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 14px}
+.button{background:var(--deep);color:var(--sand);padding:11px 20px;border-radius:999px;text-decoration:none;font-weight:600}
+.steps{list-style:none;counter-reset:step;padding:0;margin:22px 0}
+.steps>li{counter-increment:step;position:relative;padding:0 0 20px 50px}
+.steps>li::before{content:counter(step);position:absolute;left:0;top:0;width:32px;height:32px;border-radius:50%;background:var(--deep);color:var(--sand);display:grid;place-items:center;font-weight:600;font-size:15px}
+.steps strong:first-child{display:block}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 18px}
+code,kbd{font:.9em ui-monospace,Menlo,Consolas,monospace;background:var(--card);border:1px solid var(--line);border-radius:5px;padding:1px 6px;overflow-wrap:anywhere}
+.popup{display:grid;grid-template-columns:240px 1fr;gap:32px;align-items:start;margin-top:20px}
+.popup img{width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+dl{margin:0}dt{font-weight:600}dd{margin:0 0 14px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 12px 8px 0;border-bottom:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+summary{cursor:pointer;font-weight:600}
+footer{padding-top:24px;padding-bottom:48px;font-size:14px;color:var(--soft);border-top:1px solid var(--line)}
+@media (max-width:620px){.popup{grid-template-columns:1fr}.popup img{max-width:240px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><img src="images/icon.png" alt="">CozySkip</div>
+<h1>Set up CozySkip</h1>
+<p>You only need the steps for your browser. No account and no coding.</p>
+<div class="buttons"><a class="button" href="#chrome">I use Chrome</a><a class="button" href="#safari">I use Safari on a Mac</a></div>
+<p class="soft">Already installed? <a href="#using">How to use it</a> · <a href="#fix">Fix a problem</a> · <a href="#update">Update or remove</a></p>
+</header>
+
+<section id="chrome">
+<h2>Chrome</h2>
+<p class="soft">Needs Chrome 111 or later on a computer.</p>
+<ol class="steps">
+<li><strong>Unzip the download</strong>On a Mac, double-click <code>CozySkip-chrome</code> in Downloads. On Windows, right-click it and choose Extract All. You get this guide and a folder called <code>CozySkip</code>.</li>
+<li><strong>Move the CozySkip folder somewhere permanent</strong>Your Documents folder is a good place. Chrome runs CozySkip from that folder, so it stops working if you delete or move it later.</li>
+<li><strong>Open Chrome's extensions page</strong>Type <code>chrome://extensions</code> in the address bar and press Enter.</li>
+<li><strong>Turn on Developer mode</strong>The switch is in the top right corner. Chrome needs it for any extension that is not from its store.</li>
+<li><strong>Click Load unpacked and choose the CozySkip folder</strong>Select the <code>CozySkip</code> folder itself, not the ZIP. A CozySkip card appears on the page.</li>
+<li><strong>Pin it</strong>Click the puzzle piece beside the address bar, then the pin next to CozySkip.</li>
+<li><strong>Reload any streaming tabs that were already open</strong>Then <a href="#check">check that it works</a>.</li>
+</ol>
+<p class="note">Chrome may remind you that developer mode extensions are on. That is normal for an extension installed by hand.</p>
+</section>
+
+<section id="safari">
+<h2>Safari on a Mac</h2>
+<p class="soft">Needs macOS 13 or later. It does not work on iPhone or iPad.</p>
+<p class="note"><strong>Before you start:</strong> this free version is not signed or checked by Apple, so your Mac will warn you and ask you to allow it. If you are not comfortable with that, please do not install it. You also need to repeat step 5 each time you quit and reopen Safari.</p>
+<ol class="steps">
+<li><strong>Unzip the download</strong>Double-click <code>CozySkip-safari</code> in Downloads. Safari may have unzipped it for you already. Drag <code>CozySkip</code> into your Applications folder.</li>
+<li><strong>Open CozySkip from Applications</strong>Your Mac says it cannot check the app. Close that message without moving the app to the Bin.</li>
+<li><strong>Allow the app</strong>Open System Settings &gt; Privacy &amp; Security, scroll down and click Open Anyway next to CozySkip. Then open the app once more.</li>
+<li><strong>Show Safari's developer settings</strong>In Safari, choose Safari &gt; Settings &gt; Advanced and turn on "Show features for web developers".</li>
+<li><strong>Allow unsigned extensions</strong>In Safari &gt; Settings &gt; Developer, turn on "Allow unsigned extensions". In older versions of Safari it is in the Develop menu at the top of the screen.</li>
+<li><strong>Turn on CozySkip</strong>In Safari &gt; Settings &gt; Extensions, tick CozySkip and allow it on your streaming sites.</li>
+<li><strong>Reload any streaming tabs that were already open</strong>Then <a href="#check">check that it works</a>.</li>
+</ol>
+<h3>Each time you reopen Safari</h3>
+<p>Safari switches "Allow unsigned extensions" off when you quit it. Repeat step 5, then make sure CozySkip is still ticked in step 6.</p>
+</section>
+
+<section id="check">
+<h2>Check that it works</h2>
+<p>Open an episode on Netflix. A small CozySkip badge sits in the bottom right corner of the page. When Netflix shows its Skip Intro button, CozySkip presses it and the badge says "Intro skipped".</p>
+<p class="soft">No badge? See <a href="#fix">Fix a problem</a>.</p>
+</section>
+
+<section id="using">
+<h2>How to use it</h2>
+<p>CozySkip works by itself. To change something, click its icon in the browser's toolbar.</p>
+<div class="popup">
+<img src="images/popup.png" alt="The CozySkip popup with its default settings">
+<dl>
+<dt>CozySkip</dt><dd>Turns everything on or off.</dd>
+<dt>Intros and Recaps</dt><dd>Presses the site's own skip button. If you wanted to watch, click Undo on the badge.</dd>
+<dt>Next episode</dt><dd>Moves on once an episode is over.</dd>
+<dt>Credits (Netflix)</dt><dd>Offers to stay for the credits, always skips them, or always stays.</dd>
+<dt>Stop after</dt><dd>Stops after this episode, or after 2 or 3.</dd>
+<dt>Bedtime</dt><dd>Pick a time. CozySkip lets the episode you are watching finish, then stops.</dd>
+<dt>Settings for one show</dt><dd>Open the popup while an episode is playing to keep that show's intro or set its speed. This appears only where CozySkip can read the show's name.</dd>
+<dt>Badge</dt><dd>Changes its look, size and corner, or hides it. Undo and Stay for credits are on the badge, so hiding it hides them too.</dd>
+</dl>
+</div>
+<h3>Keyboard shortcuts</h3>
+<table>
+<tr><th>Action</th><th>Mac</th><th>Windows</th></tr>
+<tr><td>Skip now</td><td><kbd>⌥ ⇧ S</kbd></td><td><kbd>Alt Shift S</kbd></td></tr>
+<tr><td>Undo a skip</td><td><kbd>⌥ ⇧ U</kbd></td><td><kbd>Alt Shift U</kbd></td></tr>
+<tr><td>Pause or resume CozySkip</td><td><kbd>⌥ ⇧ P</kbd></td><td><kbd>Alt Shift P</kbd></td></tr>
+</table>
+<h3>Where it works</h3>
+<p>Built for Netflix, Prime Video, JioHotstar, Apple TV+, Disney+, HBO Max, Hulu, Crunchyroll, SonyLIV, ZEE5, Paramount+ and Peacock. This is an early release: so far only Skip Intro on Netflix has been confirmed on the real site.</p>
+</section>
+
+<section id="fix">
+<h2>Fix a problem</h2>
+<details><summary>Nothing happens on a streaming site</summary><p>Reload the page. Open the popup and check that CozySkip is on. In Safari, also check that CozySkip is allowed on that site. CozySkip can only skip when the site offers a skip button.</p></details>
+<details><summary>Chrome says "Manifest file is missing or unreadable"</summary><p>The wrong folder was chosen. Click Load unpacked again and pick the <code>CozySkip</code> folder that has <code>manifest.json</code> directly inside it.</p></details>
+<details><summary>CozySkip disappeared from Chrome</summary><p>Its folder was probably moved or deleted. Put it back, or unzip the download again and repeat the Chrome steps from step 2.</p></details>
+<details><summary>CozySkip is missing or off in Safari</summary><p>Turn on "Allow unsigned extensions" again (step 5). Safari switches it off each time you quit. If CozySkip is still not listed, open the app from Applications once, then reopen Safari and repeat step 5.</p></details>
+<details><summary>I cannot see Open Anyway on my Mac</summary><p>Open CozySkip from Applications again, close the message, then go straight back to Privacy &amp; Security. A Mac managed by a workplace or school may block the app completely.</p></details>
+<details><summary>A video will not play</summary><p>Turn CozySkip off in its popup and reload the page. If that fixes it, please report it.</p></details>
+<p>Still stuck? <a href="https://github.com/ByteForge-sg/cozyskip/issues">Report the problem</a> with your browser, the site and any error code. Reports are public, so leave out personal information.</p>
+</section>
+
+<section id="update">
+<h2>Update or remove</h2>
+<p>CozySkip does not update by itself. New versions are on the <a href="https://byteforge-sg.github.io/cozyskip/">CozySkip website</a>.</p>
+<h3>Chrome</h3>
+<p><strong>Update:</strong> replace your <code>CozySkip</code> folder with the new one, in the same place and with the same name. Then click the reload arrow on CozySkip's card in <code>chrome://extensions</code>.</p>
+<p><strong>Remove:</strong> click Remove on the same card, then delete the folder.</p>
+<h3>Safari</h3>
+<p><strong>Update:</strong> replace CozySkip in Applications with the new one and open it. You may need to allow it again, as in step 3.</p>
+<p><strong>Remove:</strong> delete CozySkip from Applications.</p>
+</section>
+</main>
+<footer><p>CozySkip is not affiliated with or endorsed by any streaming service. <a href="https://github.com/ByteForge-sg/cozyskip/blob/main/PRIVACY.md">Privacy policy</a></p></footer>
+</body>
+</html>

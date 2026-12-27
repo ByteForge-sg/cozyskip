@@ -41,10 +41,10 @@ footer{padding-top:28px;padding-bottom:48px;font-size:14px;color:var(--soft);bor
 <h1>Skip the intro. Keep the evening.</h1>
 <p>CozySkip presses Skip Intro and Skip Recap for you, moves on when an episode is over, and stops when you said you would.</p>
 <div class="buttons">
-<a class="button" href="https://github.com/ByteForge-sg/cozyskip/releases/download/v1.0.0/CozySkip-chrome-1.0.0.zip">Download for Chrome</a>
-<a class="button" href="https://github.com/ByteForge-sg/cozyskip/releases/download/v1.0.0/CozySkip-safari-1.0.0.zip">Download for Safari</a>
+<a class="button" data-guide="guide.html#chrome" href="https://github.com/ByteForge-sg/cozyskip/releases/download/v1.0.0/CozySkip-chrome-1.0.0.zip">Download for Chrome</a>
+<a class="button" data-guide="guide.html#safari" href="https://github.com/ByteForge-sg/cozyskip/releases/download/v1.0.0/CozySkip-safari-1.0.0.zip">Download for Safari</a>
 </div>
-<p class="soft">Free. Version 1.0.0. Installed by hand, not from a store: <a href="#install">see how</a>.</p>
+<p class="soft">Free. Version 1.0.0. Installed by hand, not from a store. The <a href="guide.html">step-by-step guide</a> opens with your download and is in the ZIP too.</p>
 </div>
 <img class="shot" src="images/popup.png" alt="The CozySkip popup, with switches for intros, recaps, next episode and Cozy Stop">
 </section>
@@ -69,8 +69,8 @@ footer{padding-top:28px;padding-bottom:48px;font-size:14px;color:var(--soft);bor
 <section id="install">
 <h2>Install it</h2>
 <div class="two">
-<div><h3>Chrome</h3><ol><li>Download and unzip into a folder you will keep.</li><li>Open <code>chrome://extensions</code> and turn on Developer mode.</li><li>Click Load unpacked and choose that folder.</li></ol><p><a href="https://github.com/ByteForge-sg/cozyskip/blob/main/INSTALL-CHROME.md">Full Chrome guide</a></p></div>
-<div><h3>Safari</h3><ol><li>Download, unzip and move CozySkip to Applications.</li><li>Open it, then allow it in System Settings &gt; Privacy &amp; Security.</li><li>In Safari's Developer settings, allow unsigned extensions, then turn on CozySkip.</li></ol><p>Safari asks for step 3 again each time you restart it, because this free build is not signed by Apple. <a href="https://github.com/ByteForge-sg/cozyskip/blob/main/INSTALL-SAFARI.md">Full Safari guide</a></p></div>
+<div><h3>Chrome</h3><ol><li>Download and unzip into a folder you will keep.</li><li>Open <code>chrome://extensions</code> and turn on Developer mode.</li><li>Click Load unpacked and choose the CozySkip folder inside it.</li></ol><p><a href="guide.html#chrome">Full Chrome guide</a></p></div>
+<div><h3>Safari</h3><ol><li>Download, unzip and move CozySkip to Applications.</li><li>Open it, then allow it in System Settings &gt; Privacy &amp; Security.</li><li>In Safari's Developer settings, allow unsigned extensions, then turn on CozySkip.</li></ol><p>Safari asks for step 3 again each time you restart it, because this free build is not signed by Apple. <a href="guide.html#safari">Full Safari guide</a></p></div>
 </div>
 </section>
 
@@ -81,12 +81,16 @@ footer{padding-top:28px;padding-bottom:48px;font-size:14px;color:var(--soft);bor
 
 <section id="support">
 <h2>Help</h2>
-<p>If a video will not play, turn CozySkip off in its popup and reload the page. Then <a href="https://github.com/ByteForge-sg/cozyskip/issues">report the problem</a> with your browser, the site and any error code. Reports are public, so leave out personal information.</p>
+<p>If a video will not play, turn CozySkip off in its popup and reload the page. The <a href="guide.html#fix">guide</a> covers other common problems. If you are still stuck, <a href="https://github.com/ByteForge-sg/cozyskip/issues">report the problem</a> with your browser, the site and any error code. Reports are public, so leave out personal information.</p>
 </section>
 </main>
 <footer>
 <p>Copyright © 2026 Shashwat Goel. All rights reserved. CozySkip is free to use but is not open source. <a href="https://github.com/ByteForge-sg/cozyskip/blob/main/LICENSE">Licence</a> · <a href="https://github.com/ByteForge-sg/cozyskip/blob/main/THIRD-PARTY-NOTICES.md">Third-party notices</a></p>
 <p>CozySkip is not affiliated with or endorsed by any streaming service. Service names belong to their owners.</p>
 </footer>
+<script>
+// The link itself downloads the ZIP; the guide opens beside it in a new tab.
+for (const link of document.querySelectorAll('[data-guide]')) link.addEventListener('click', () => window.open(link.dataset.guide, '_blank'));
+</script>
 </body>
 </html>
